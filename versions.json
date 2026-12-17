@@ -1,7 +1,7 @@
 {
-  "claude_code": "2.1.351",
-  "gemini_cli": "0.74.0",
+  "claude_code": "2.1.352",
+  "gemini_cli": "0.74.1",
   "codex_cli": "0.178.0",
-  "updated_at": "2026-12-16T23:43:06Z",
+  "updated_at": "2026-12-17T21:43:00Z",
   "note": "Managed by GitHub Actions — do not edit manually"
 }
